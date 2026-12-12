@@ -15,8 +15,8 @@
   "groups": {
     "openai": 28,
     "anthropic": 21,
-    "gemini": 50,
+    "gemini": 57,
     "openrouter": 1
   },
-  "total_unique_domains": 100
+  "total_unique_domains": 107
 }
