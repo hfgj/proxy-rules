@@ -13,10 +13,10 @@
     ]
   },
   "groups": {
-    "openai": 28,
+    "openai": 29,
     "anthropic": 21,
     "gemini": 58,
     "openrouter": 1
   },
-  "total_unique_domains": 108
+  "total_unique_domains": 109
 }
